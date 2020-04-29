@@ -34,5 +34,20 @@ Collecting six>=1.5.2 (from grpcio)
 Installing collected packages: six, grpcio
 Successfully installed grpcio-1.28.1 six-1.14.0
 
+
+## ModuleNotFoundError: No module named 'google'
+C:\Users\Panda> pip install protobuf -i https://pypi.tuna.tsinghua.edu.cn/simple/
+Collecting protobuf
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ff/52/a71156b82dbb8a40833b7a571e22c9e65ca4204a56739f97d3eaa25d111e/protobuf-3.11.3-cp36-cp36m-win_amd64
+.whl (1.1MB)
+    100% |████████████████████████████████| 1.1MB 312kB/s
+Requirement already satisfied: six>=1.9 in d:\python36\lib\site-packages (from protobuf)
+Requirement already satisfied: setuptools in d:\python36\lib\site-packages (from protobuf)
+Installing collected packages: protobuf
+Successfully installed protobuf-3.11.3
+You are using pip version 9.0.1, however version 20.1 is available.
+You should consider upgrading via the 'python -m pip install --upgrade pip' command.
+
+C:\Users\panda> pip install --upgrade pip  -i https://pypi.tuna.tsinghua.edu.cn/simple/
 ```
 
