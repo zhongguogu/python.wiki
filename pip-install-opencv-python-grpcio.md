@@ -49,5 +49,15 @@ You are using pip version 9.0.1, however version 20.1 is available.
 You should consider upgrading via the 'python -m pip install --upgrade pip' command.
 
 C:\Users\panda> pip install --upgrade pip  -i https://pypi.tuna.tsinghua.edu.cn/simple/
+
+当前pip版本是9.0.1，现在需要升级为20.1 可以是离线下载
+https://pypi.tuna.tsinghua.edu.cn/packages/54/2e/df11ea7e23e7e761d484ed3740285a34e38548cf2bad2bed3dd5768ec8b9/pip-20.1-py2.py3-none-any.whl 
+
+D:\software\python>python pip-20.1-py2.py3-none-any.whl/pip install pip-20.1-py2.py3-none-any.whl
+Processing d:\software\python\pip-20.1-py2.py3-none-any.whl
+Installing collected packages: pip
+Successfully installed pip-20.1
+
+D:\software\python>
 ```
 
