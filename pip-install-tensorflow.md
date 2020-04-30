@@ -1,5 +1,5 @@
-(venv) panda@sh-pip-pdfengine02:~/anaconda3/bin$ 
-(venv) panda@sh-pip-pdfengine02:~/anaconda3/bin$ pip install tensorflow --ignore-installed  -i https://pypi.tuna.tsinghua.edu.cn/simple/ --default-timeout=9999999
+(venv) panda@sh-pip-pdf:~/anaconda3/bin$ 
+(venv) panda@sh-pip-pdf:~/anaconda3/bin$ pip install tensorflow --ignore-installed  -i https://pypi.tuna.tsinghua.edu.cn/simple/ --default-timeout=9999999
 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple/
 Collecting tensorflow
   Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1d/56/0dbdae2a3c527a119bec0d5cf441655fe030ce1daa6fa6b9542f7dbd8664/tensorflow-2.1.0-cp37-cp37m-manylinux2010_x86_64.whl (421.8 MB)
