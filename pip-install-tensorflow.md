@@ -1,3 +1,4 @@
+```
 (venv) panda@sh-pip-pdf:~/anaconda3/bin$ 
 (venv) panda@sh-pip-pdf:~/anaconda3/bin$ pip install tensorflow --ignore-installed  -i https://pypi.tuna.tsinghua.edu.cn/simple/ --default-timeout=9999999
 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple/
@@ -111,3 +112,4 @@ Building wheels for collected packages: absl-py, termcolor, wrapt, gast
 Successfully built absl-py termcolor wrapt gast
 Installing collected packages: six, google-pasta, absl-py, numpy, h5py, keras-applications, grpcio, astor, termcolor, setuptools, protobuf, keras-preprocessing, wheel, tensorflow-estimator, scipy, wrapt, werkzeug, chardet, certifi, idna, urllib3, requests, oauthlib, requests-oauthlib, pyasn1, pyasn1-modules, cachetools, rsa, google-auth, google-auth-oauthlib, markdown, tensorboard, opt-einsum, gast, tensorflow
 Successfully installed absl-py-0.9.0 astor-0.8.1 cachetools-4.1.0 certifi-2020.4.5.1 chardet-3.0.4 gast-0.2.2 google-auth-1.14.1 google-auth-oauthlib-0.4.1 google-pasta-0.2.0 grpcio-1.28.1 h5py-2.10.0 idna-2.9 keras-applications-1.0.8 keras-preprocessing-1.1.0 markdown-3.2.1 numpy-1.18.3 oauthlib-3.1.0 opt-einsum-3.2.1 protobuf-3.11.3 pyasn1-0.4.8 pyasn1-modules-0.2.8 requests-2.23.0 requests-oauthlib-1.3.0 rsa-4.0 scipy-1.4.1 setuptools-46.1.3.post20200330 six-1.14.0 tensorboard-2.1.1 tensorflow-2.1.0 tensorflow-estimator-2.1.0 termcolor-1.1.0 urllib3-1.25.9 werkzeug-1.0.1 wheel-0.34.2 wrapt-1.12.1
+```
